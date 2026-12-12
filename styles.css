@@ -818,7 +818,6 @@ nav a.active {
     margin: 0 auto;
     background-color: var(--card-bg-solid);
     border: 1px solid var(--border);
-    border-left: 4px solid var(--primary);
     border-radius: 0.5rem;
     padding: 1.5rem 2rem;
     box-shadow: var(--shadow-md);
