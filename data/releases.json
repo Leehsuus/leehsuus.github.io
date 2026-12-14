@@ -6,7 +6,7 @@
         "version": "18.0",
         "date": "Coming Soon",
         "features": [
-          "Offline Library: save whole works to read without a connection, even if the author later deletes them.",
+          "Offline Library: save whole works to read without a connection.",
           "Reading controls now work in Entire Work view, so you can mark chapters as read without switching to chapter by chapter."
         ]
       }
