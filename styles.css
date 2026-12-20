@@ -145,6 +145,11 @@ header {
     box-shadow: 0 4px 10px rgba(var(--primary-rgb), 0.25);
 }
 
+/* Logo de Natal (temporário): fundo branco no cabeçalho, porque a imagem é transparente */
+header .logo-icon {
+    background-color: #fff;
+}
+
 nav {
     display: flex;
     align-items: center;
