@@ -382,7 +382,7 @@
         <h3>Choose your browser</h3>
         <p>Select the store for your browser to install the extension.</p>
         <div class="install-options">
-            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <div class="install-option">
                 <a href="https://chromewebstore.google.com/detail/ao3-advanced-marker/mfpefhlopjkdhgjmihliggklkkkppfan"
                     class="btn-install-option btn-chrome" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
@@ -391,10 +391,9 @@
                     </svg>
                     Chrome Web Store
                 </a>
-                <span style="font-size: 0.85rem; color: var(--text-muted); text-align: center;">Also for Opera, Brave &
-                    Edge (PC)</span>
+                <span class="install-note">For PC. Also for Opera, Brave &amp; Edge</span>
             </div>
-            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <div class="install-option">
                 <a href="https://addons.mozilla.org/en-US/firefox/addon/advanced-marker/"
                     class="btn-install-option btn-firefox" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
@@ -403,10 +402,21 @@
                     </svg>
                     Firefox Add-ons
                 </a>
-                <span style="font-size: 0.85rem; color: var(--text-muted); text-align: center;">For PC & <strong>Mobile
-                        (Android)</strong></span>
+                <span class="install-note">For PC &amp; <strong>Android</strong></span>
+            </div>
+            <div class="install-option">
+                <a href="installGuide.html#iphone" class="btn-install-option btn-orion">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="24" height="24">
+                        <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                        <path d="M11 18h2" />
+                    </svg>
+                    Orion Browser
+                </a>
+                <span class="install-note">For <strong>iPhone &amp; iPad</strong>: see how to install</span>
             </div>
         </div>
+        <a href="installGuide.html" class="install-help">Need help? Step-by-step install guide →</a>
     </div>
     <script>
         function openInstallModal(e) {
