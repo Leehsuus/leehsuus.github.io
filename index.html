@@ -9,7 +9,7 @@
 
     <!-- SEO Meta Tags -->
     <meta name="description"
-        content="Advanced Marker is an unofficial, privacy-focused browser extension for Archive of Our Own (AO3) readers: reading history, bookmarks, highlights, and optional Google Drive sync.">
+        content="Advanced Marker is an unofficial, privacy-focused browser extension for Archive of Our Own (AO3) readers: reading status, stats, chapter notes and Google Drive backup. For PC, Android and iPhone.">
     <meta name="keywords"
         content="Advanced Marker, unofficial AO3 extension, Archive of Our Own, browser extension, reading history, bookmarks, Google Drive sync">
     <meta name="author" content="Advanced Marker Team">
@@ -80,8 +80,8 @@
             <div class="hero-grid">
                 <div class="hero-content fade-up">
                     <h1>Advanced Marker: an unofficial <span>reading tracker</span> for Archive of Our Own</h1>
-                    <p>Advanced Marker is a browser extension made by a fellow reader. Track your history, highlight
-                        quotes, manage your queue, and back up your data to your own Google Drive.</p>
+                    <p>Advanced Marker is a browser extension made by a fellow reader. Mark what you've read, keep your
+                        place in every fic, rate and take notes on chapters, and see your reading stats.</p>
                     <div class="hero-actions">
                         <a href="#" onclick="openInstallModal(event)" class="btn-primary" target="_blank"
                             rel="noopener">
@@ -91,8 +91,10 @@
                             </svg>
                             Install Extension
                         </a>
-                        <a href="#pro" class="btn-secondary">Explore PRO Features</a>
+                        <a href="features.html" class="btn-secondary">See All Features</a>
                     </div>
+                    <div class="hero-devices">Works on PC, Android and iPhone. <a href="installGuide.html">How to
+                            install</a></div>
                 </div>
 
                 <div class="hero-visual fade-up" style="transition-delay: 200ms;">
@@ -119,6 +121,50 @@
                 <h2>Powerful Tools. Seamless Integration.</h2>
                 <p>Everything you need to organize your reading, added to the AO3 pages you already
                     use.</p>
+            </div>
+
+            <!-- Quick overview of the free features -->
+            <div class="feature-tiles fade-up">
+                <a href="readingStatusGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
+                    <h3>Reading Status</h3>
+                    <p>See at a glance what you finished, started or skipped.</p>
+                </a>
+                <a href="reviewsGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9" /><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" /></svg>
+                    <h3>Notes &amp; Ratings</h3>
+                    <p>Private notes and stars for each chapter.</p>
+                </a>
+                <a href="statsGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10" /><path d="M12 20V4" /><path d="M6 20v-6" /></svg>
+                    <h3>Reading Stats</h3>
+                    <p>Words read, streaks, yearly goal and top fandoms.</p>
+                </a>
+                <a href="browsingGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" /></svg>
+                    <h3>Reading Filter</h3>
+                    <p>Hide the fics you already read from AO3 lists.</p>
+                </a>
+                <a href="browsingGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l5 5 5-5" /><path d="M7 13l5 5 5-5" /></svg>
+                    <h3>Infinite Scroll</h3>
+                    <p>The next page of results loads as you scroll.</p>
+                </a>
+                <a href="kudosGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+                    <h3>My Kudos</h3>
+                    <p>A searchable list of the fics you left kudos on.</p>
+                </a>
+                <a href="bookmarksGuide.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /></svg>
+                    <h3>AO3 Bookmarks</h3>
+                    <p>Can save a private AO3 bookmark for every fic you mark.</p>
+                </a>
+                <a href="syncGuideDrive.html" class="feature-tile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg>
+                    <h3>Drive Backup</h3>
+                    <p>Keep a copy of everything in your Google Drive.</p>
+                </a>
             </div>
 
             <!-- Feature 1: Reading Status -->
@@ -161,88 +207,104 @@
                 </div>
             </div>
 
-            <!-- Feature 2: Text Highlights (PRO) -->
+            <!-- Feature 2: Notes and ratings -->
             <div class="feature-row reverse fade-up">
                 <div class="feature-text">
                     <h3>
-                        Text Highlights &amp; Notes
-                        <span class="feature-badge"
-                            style="background: rgba(255, 215, 0, 0.2); color: #b8860b;">PRO</span>
+                        Chapter Notes &amp; Ratings
+                        <span class="feature-badge">FREE</span>
                     </h3>
-                    <p>Select any text to highlight it in vibrant colors. Write private chapter reviews, rate chapters
-                        with stars, and view all your annotations in your personal Notebook.</p>
+                    <p>Write down what you thought of a chapter and rate it with stars, right on the page. Your notes are private: only you can see them.</p>
                     <ul class="feature-list">
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Floating color menu with dark/light mode support
+                            Notes and star ratings for each chapter
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Scrollbar minimap to easily locate annotations
+                            Your average rating shown in AO3 lists
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Searchable Notebook dashboard
+                            Everything in one searchable Notebook
                         </li>
                     </ul>
                 </div>
                 <div class="feature-media">
-                    <div class="video-zoom-wrap" style="--vz-scale: 2.2; --vz-x: -5%; --vz-y: -2%;">
-                        <video autoplay loop muted playsinline>
-                            <source src="assets/highlight-demo.mp4" type="video/mp4">
-                        </video>
-                    </div>
+                    <img src="assets/showcase/notebook.png" alt="My Notebook with chapter notes grouped by fic" width="1320" height="912" loading="lazy">
                 </div>
             </div>
 
-            <!-- Feature 3: Want to Read (PRO) -->
+            <!-- Feature 3: Reading stats -->
             <div class="feature-row fade-up">
                 <div class="feature-text">
                     <h3>
-                        Want To Read Queue
-                        <span class="feature-badge"
-                            style="background: rgba(255, 215, 0, 0.2); color: #b8860b;">PRO</span>
+                        Reading Stats
+                        <span class="feature-badge">FREE</span>
                     </h3>
-                    <p>Build your reading list effortlessly. Click the bookmark icon on any blurb to add it to your
-                        queue, accessible instantly from the AO3 header dropdown anywhere on the site.</p>
+                    <p>Find out how much you really read. The extension counts the words of every chapter you mark and turns them into your own dashboard.</p>
                     <ul class="feature-list">
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            One-click queueing from search results
+                            Words read, daily average and reading streak
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Auto-cleanup when a work is marked as read
+                            A yearly goal you set yourself
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Dedicated WTR filter for your bookmarks page
+                            Top fandoms and most-read authors
                         </li>
                     </ul>
                 </div>
                 <div class="feature-media">
-                    <div class="video-zoom-wrap" style="--vz-scale: 2.2; --vz-x: -5%; --vz-y: -2%;">
-                        <video autoplay loop muted playsinline>
-                            <source src="assets/wtr-demo.mp4" type="video/mp4">
-                        </video>
-                    </div>
+                    <img src="assets/showcase/stats.png" alt="Stats with reading streak, yearly goal and words read" width="1320" height="912" loading="lazy">
                 </div>
             </div>
 
-            <!-- Feature 4: Cloud Sync -->
+            <!-- Feature 4: My Kudos -->
             <div class="feature-row reverse fade-up">
+                <div class="feature-text">
+                    <h3>
+                        My Kudos
+                        <span class="feature-badge">FREE</span>
+                    </h3>
+                    <p>AO3 doesn't show you which fics you left kudos on. Advanced Marker keeps that list for you, grouped by fandom.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            Saved when you leave kudos, nothing else to do
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            Search by title, author or fandom
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-media">
+                    <img src="assets/showcase/kudos.png" alt="My Kudos with fics grouped by fandom" width="1320" height="912" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Feature 5: Cloud Sync -->
+            <div class="feature-row fade-up">
                 <div class="feature-text">
                     <h3>
                         Google Drive Sync
@@ -285,41 +347,88 @@
                 </div>
             </div>
 
-            <!-- Feature 5: Bookmark Grouping (PRO) -->
-            <div class="feature-row fade-up">
+            <!-- Feature 6: Text Highlights (PRO) -->
+            <div class="feature-row reverse fade-up">
                 <div class="feature-text">
                     <h3>
-                        Bookmark Folder Grouping
+                        Text Highlights
                         <span class="feature-badge"
                             style="background: rgba(255, 215, 0, 0.2); color: #b8860b;">PRO</span>
                     </h3>
-                    <p>Clean up your massive bookmark list. Automatically group your AO3 bookmarks into beautiful,
-                        color-coded collapsible folders sorted by Fandom.</p>
+                    <p>Select any text to highlight it in color and find your favorite quotes again whenever you want.</p>
                     <ul class="feature-list">
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Custom folder colors
+                            Floating color menu with dark/light mode support
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24">
                                 <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
                             </svg>
-                            Collapsible UI for better navigation
+                            Scrollbar minimap to easily find your highlights
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            All your highlights in one searchable page
                         </li>
                     </ul>
                 </div>
                 <div class="feature-media">
                     <div class="video-zoom-wrap" style="--vz-scale: 2.2; --vz-x: -5%; --vz-y: -2%;">
                         <video autoplay loop muted playsinline>
-                            <source src="assets/bookmarks-demo.mp4" type="video/mp4">
+                            <source src="assets/highlight-demo.mp4" type="video/mp4">
                         </video>
                     </div>
                 </div>
             </div>
-        </div>
 
+            <!-- Feature 7: Want to Read (PRO) -->
+            <div class="feature-row fade-up">
+                <div class="feature-text">
+                    <h3>
+                        Want To Read Queue
+                        <span class="feature-badge"
+                            style="background: rgba(255, 215, 0, 0.2); color: #b8860b;">PRO</span>
+                    </h3>
+                    <p>Build your reading list effortlessly. Click the bookmark icon on any blurb to add it to your
+                        queue, accessible instantly from the AO3 header dropdown anywhere on the site.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            One-click queueing from search results
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            Auto-cleanup when a work is marked as read
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            Dedicated WTR filter for your bookmarks page
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-media">
+                    <div class="video-zoom-wrap" style="--vz-scale: 2.2; --vz-x: -5%; --vz-y: -2%;">
+                        <video autoplay loop muted playsinline>
+                            <source src="assets/wtr-demo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-more fade-up">
+                <a href="features.html" class="btn-secondary">See All Features</a>
+            </div>
         </div>
     </section>
 
@@ -600,7 +709,7 @@
         <h3>Choose your browser</h3>
         <p>Select the store for your browser to install the extension.</p>
         <div class="install-options">
-            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <div class="install-option">
                 <a href="https://chromewebstore.google.com/detail/ao3-advanced-marker/mfpefhlopjkdhgjmihliggklkkkppfan"
                     class="btn-install-option btn-chrome" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
@@ -609,11 +718,9 @@
                     </svg>
                     Chrome Web Store
                 </a>
-                <span style="font-size: 0.85rem; color: var(--text-muted); text-align: center;">Also for Opera, Brave &
-                    Edge
-                    (PC)</span>
+                <span class="install-note">For PC. Also for Opera, Brave &amp; Edge</span>
             </div>
-            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <div class="install-option">
                 <a href="https://addons.mozilla.org/en-US/firefox/addon/advanced-marker/"
                     class="btn-install-option btn-firefox" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
@@ -622,10 +729,21 @@
                     </svg>
                     Firefox Add-ons
                 </a>
-                <span style="font-size: 0.85rem; color: var(--text-muted); text-align: center;">For PC & <strong>Mobile
-                        (Android)</strong></span>
+                <span class="install-note">For PC &amp; <strong>Android</strong></span>
+            </div>
+            <div class="install-option">
+                <a href="installGuide.html#iphone" class="btn-install-option btn-orion">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="24" height="24">
+                        <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                        <path d="M11 18h2" />
+                    </svg>
+                    Orion Browser
+                </a>
+                <span class="install-note">For <strong>iPhone &amp; iPad</strong>: see how to install</span>
             </div>
         </div>
+        <a href="installGuide.html" class="install-help">Need help? Step-by-step install guide →</a>
     </div>
     <script>
         function openInstallModal(e) {

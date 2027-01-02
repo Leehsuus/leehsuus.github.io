@@ -510,6 +510,22 @@ nav a.active {
     }
 }
 
+.hero-devices {
+    margin-top: 1.25rem;
+    font-size: 0.95rem;
+    color: var(--dark-muted);
+}
+
+.hero-devices a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-devices a:hover {
+    text-decoration: underline;
+}
+
 .hero-visual {
     position: relative;
     perspective: 1000px;
@@ -595,6 +611,61 @@ nav a.active {
 .section-header p {
     font-size: 1.1rem;
     color: var(--dark-muted);
+}
+
+/* Quick overview tiles (home page) */
+.feature-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 4rem;
+}
+
+@media (min-width: 900px) {
+    .feature-tiles {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem;
+        margin-bottom: 6rem;
+    }
+}
+
+.feature-tile {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.feature-tile:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-md);
+}
+
+.feature-tile svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    stroke: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.feature-tile h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.feature-tile p {
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--dark-muted);
+}
+
+.section-more {
+    text-align: center;
 }
 
 .feature-row {
@@ -1130,6 +1201,8 @@ nav a.active {
 }
 
 .guide-section {
+    /* keeps the title visible below the fixed header when coming from a link */
+    scroll-margin-top: 6rem;
     margin-bottom: 3.5rem;
 }
 
@@ -1525,6 +1598,11 @@ footer {
         padding: 2.5rem 0 2rem;
     }
 
+    /* The features come right after the buttons; the Stats screen is shown further down */
+    .hero-visual {
+        display: none;
+    }
+
     /* --- Feature section --- */
     .showcase-section {
         padding: 2.5rem 0;
@@ -1789,6 +1867,45 @@ footer {
     background-color: #E25822;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(255, 113, 57, 0.3);
+}
+
+.btn-orion {
+    background-color: var(--primary);
+    color: white !important;
+}
+
+.btn-orion:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.3);
+}
+
+.btn-install-option svg {
+    flex-shrink: 0;
+}
+
+.install-option {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.install-note {
+    font-size: 0.85rem;
+    color: var(--dark-muted);
+}
+
+.install-help {
+    display: block;
+    margin-top: 1.5rem;
+    color: var(--primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.install-help:hover {
+    text-decoration: underline;
 }
 
 .install-close {
