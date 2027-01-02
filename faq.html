@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Advanced Marker</title>
+    <link rel="icon" type="image/png" href="assets/brand/icon48.png">
+    <meta name="description" content="Answers to common questions about Advanced Marker: Google Drive login, using two devices, missing stats, phones, privacy and how to get help.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20270102">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo-group">
+                    <img src="assets/brand/icon48.png" alt="Advanced Marker Logo" class="logo-icon">
+                    <span>Advanced Marker</span>
+                </a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav">
+                    <a href="index.html#features">Showcase</a>
+                    <a href="features.html">All Features</a>
+                    <a href="index.html#pro">Support (PRO)</a>
+                    <a href="manuals.html">Manuals</a>
+                    <a href="faq.html" class="active">FAQ</a>
+                    <a href="releases.html">Releases</a>
+                    <div class="nav-dropdown">
+                        <span class="dropdown-btn">Legal <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg></span>
+                        <div class="dropdown-content">
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Service</a>
+                        </div>
+                    </div>
+                    <a href="#" onclick="openInstallModal(event)" class="btn-nav" target="_blank"
+                        rel="noopener">Install</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>FAQ</span>
+            </div>
+            <h1>Frequently Asked <span>Questions</span></h1>
+            <p>Quick answers about sync, stats, phones and your data.</p>
+        </div>
+    </div>
+
+    <!-- Guide Body -->
+    <div class="container">
+        <div class="guide-layout">
+
+            <!-- Main Content -->
+            <article class="guide-content">
+
+                <div class="guide-section" id="questions">
+                    <div class="section-title">
+                        <h2>Find Your Question</h2>
+                    </div>
+                    <form class="faq-search" id="faq-search" role="search">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <path d="M21 21l-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" id="faq-query" placeholder="Search, e.g. Google login" aria-label="Search the questions"
+                            autocomplete="off" enterkeyhint="search">
+                        <button type="button" id="faq-clear" aria-label="Clear search" hidden>&times;</button>
+                    </form>
+                    <p class="faq-status" id="faq-status" role="status" hidden></p>
+                    <ul id="faq-index">
+                        <li><a href="#drive-login">The Google login opens but never finishes. What do I do?</a></li>
+                        <li><a href="#other-device">I turned on Automatic Backup. Why is my reading not on my other device?</a></li>
+                        <li><a href="#drive-differs">Why is the data on Drive different from what I see on my device?</a></li>
+                        <li><a href="#combine-devices">I read on two devices. Can I put both histories together?</a></li>
+                        <li><a href="#jsonbin">I use JSONBin. Should I change to Google Drive?</a></li>
+                        <li><a href="#new-year">It's a new year and my stats are empty. Did I lose everything?</a></li>
+                        <li><a href="#stats-missing">Why didn't something I read show up in my stats?</a></li>
+                        <li><a href="#remove-entry">I logged something by mistake. Can I remove it?</a></li>
+                        <li><a href="#phones">Does it work on my phone?</a></li>
+                        <li><a href="#no-buttons">I installed it, but the buttons don't show up on AO3. Why?</a></li>
+                        <li><a href="#who-sees">Who can see my notes, ratings and reading history?</a></li>
+                        <li><a href="#uninstall">What happens to my data if I uninstall or change devices?</a></li>
+                        <li><a href="#report">How do I report a problem?</a></li>
+                    </ul>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="guide-section" id="drive">
+                    <div class="section-title">
+                        <div class="section-num">1</div>
+                        <h2>Google Drive &amp; Other Devices</h2>
+                    </div>
+
+                    <div class="faq-item" data-keywords="sign in account stuck loading loads forever firefox permission permissions connect authenticate sync">
+                        <h3 id="drive-login">The Google login opens but never finishes. What do I do?</h3>
+                        <p>This usually happens on Firefox, when the extension isn't allowed on the page that completes the login. Open the permissions of Advanced Marker in Firefox, turn on every site in the list and log in again. <a href="installGuide.html#firefox-permissions">See how to allow it, step by step</a>.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="sync synchronize phone mobile computer pc laptop iphone android missing transfer">
+                        <h3 id="other-device">I turned on Automatic Backup. Why is my reading not on my other device?</h3>
+                        <p>Automatic Backup only <strong>sends</strong> your data to Google Drive, once every 24 hours, when you open AO3. It doesn't bring anything to your other devices. To get your reading there:</p>
+                        <ol>
+                        <li>On the other device, open <strong>Cloud Settings</strong>, choose <strong>Google Drive</strong>, log in with the same Google account and click <strong>Save Settings</strong>.</li>
+                        <li>Open a list of works on AO3 and, in <strong>Marker Tools</strong>, click <strong>Download from Drive</strong>.</li>
+                        </ol>
+                        <p>The download replaces what's on that device, so if you already read there, see <a href="#combine-devices">the question about combining devices</a> first.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="sync synchronize wrong old outdated phone pc backup not updated">
+                        <h3 id="drive-differs">Why is the data on Drive different from what I see on my device?</h3>
+                        <p>Drive keeps a copy from the last time a device sent its data. If you read after that, Drive is behind. With Automatic Backup on, it can be up to a day behind, or more if you haven't opened AO3.</p>
+                        <p>It also happens when two devices send to the same Google account: each one replaces the copy on Drive with its own data. Keep Automatic Backup on only on the device you read on the most.</p>
+                        <p>To send your data right away, turn off <strong>Automatic Backup</strong> in Cloud Settings and click <strong>Save Settings</strong>. The <strong>Upload to Drive</strong> link then shows in Marker Tools.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="sync synchronize merge join two phones pc computer laptop overwrite">
+                        <h3 id="combine-devices">I read on two devices. Can I put both histories together?</h3>
+                        <p>Not yet. <strong>Download from Drive</strong> replaces the history, stats, notes and settings of the device you're on with the copy from Drive. Only your text highlights are combined.</p>
+                        <p>So choose the device with the most complete history, upload from it and download on the other one. Anything you marked only on the other one is replaced.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="json bin api key sync backup migrate switch">
+                        <h3 id="jsonbin">I use JSONBin. Should I change to Google Drive?</h3>
+                        <p>Yes. JSONBin will be removed in a future version, and it doesn't save your Want to Read list, highlights, kudos history or settings. On the device that has your data, choose <strong>Google Drive</strong> in Cloud Settings, log in and click <strong>Save Settings</strong>, then click <strong>Upload to Drive</strong> in Marker Tools. See the <a href="syncGuideDrive.html">Google Drive guide</a>.</p>
+                    </div>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="guide-section" id="stats">
+                    <div class="section-title">
+                        <div class="section-num">2</div>
+                        <h2>Reading Stats</h2>
+                    </div>
+
+                    <div class="faq-item" data-keywords="lost january reset zero gone disappeared deleted wrapped 2026 previous last year goal history">
+                        <h3 id="new-year">It's a new year and my stats are empty. Did I lose everything?</h3>
+                        <p>No. Stats Data starts again every January, and last year becomes a summary. To see it, open <strong>Stats Data</strong> and pick the year marked <strong>(Archived)</strong> in the menu at the top right. The entries of Detailed History are not kept from one year to the next. <a href="statsGuide.html">More in the Reading Stats guide</a>.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="lost statistics not counting count tracking words streak not working zero log">
+                        <h3 id="stats-missing">Why didn't something I read show up in my stats?</h3>
+                        <p>Opening a fic doesn't count as reading it. Your stats only count when you click <strong>Mark as Read</strong>, <strong>Chapter Read</strong> or <strong>+ Re-read</strong>, and only with tracking on.</p>
+                        <p>If you click the buttons and still nothing shows up, open <strong>Stats Settings</strong>, turn <strong>Enable Reading Tracking</strong> off and on again, even if it already looks on, and click <strong>Save Settings</strong>. What you read while tracking wasn't working can't be recovered.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="delete undo wrong entry statistics words history">
+                        <h3 id="remove-entry">I logged something by mistake. Can I remove it?</h3>
+                        <p>Yes. In <strong>Stats Data</strong>, find it in <strong>Detailed History</strong> and click the <strong>✕</strong>. Its words leave your stats and your yearly goal. This can't be undone, and only works for the current year.</p>
+                    </div>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="guide-section" id="devices">
+                    <div class="section-title">
+                        <div class="section-num">3</div>
+                        <h2>Phones &amp; Browsers</h2>
+                    </div>
+
+                    <div class="faq-item" data-keywords="mobile iphone ios ipad android safari chrome app tablet cellphone">
+                        <h3 id="phones">Does it work on my phone?</h3>
+                        <p>Yes, with the right browser: <a href="installGuide.html#android">Firefox on Android</a> and <a href="installGuide.html#iphone">Orion on iPhone and iPad</a>. The Chrome app for phones doesn't accept extensions.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="not working missing disappeared button permission permissions firefox install">
+                        <h3 id="no-buttons">I installed it, but the buttons don't show up on AO3. Why?</h3>
+                        <p>Reload the AO3 page first: a page that was already open doesn't get the buttons. If they still don't show up on Firefox, the extension may not be allowed on AO3. <a href="installGuide.html#firefox-permissions">See how to allow it</a>.</p>
+                    </div>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="guide-section" id="data">
+                    <div class="section-title">
+                        <div class="section-num">4</div>
+                        <h2>Your Data &amp; Privacy</h2>
+                    </div>
+
+                    <div class="faq-item" data-keywords="private public privacy security safe reviews review comments author data">
+                        <h3 id="who-sees">Who can see my notes, ratings and reading history?</h3>
+                        <p>Only you. Everything stays in your browser. It's never sent to the author, to AO3 or to the developer. If you connect Google Drive, the backup goes to a private folder in your own account.</p>
+                        <p>One exception you control: with bookmark sync on, marking a fic as read also creates a bookmark in your AO3 account. See the <a href="bookmarksGuide.html">AO3 Bookmarks guide</a> and the <a href="privacy.html">Privacy Policy</a>.</p>
+                    </div>
+
+                    <div class="faq-item" data-keywords="delete lose lost new phone new computer reinstall remove backup restore transfer">
+                        <h3 id="uninstall">What happens to my data if I uninstall or change devices?</h3>
+                        <p>Uninstalling deletes everything the extension saved in that browser. Before you do it, click <strong>Upload to Drive</strong> in Marker Tools. If the link isn't there, <a href="#drive-differs">turn off Automatic Backup first</a>. On the new device, install the extension and <a href="syncGuideDrive.html">set up Google Drive</a> with the same account, then click <strong>Download from Drive</strong>.</p>
+                    </div>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="guide-section" id="help">
+                    <div class="section-title">
+                        <div class="section-num">5</div>
+                        <h2>Still Need Help?</h2>
+                    </div>
+
+                    <div class="faq-item" data-keywords="bug error contact email support help issue broken feedback suggestion">
+                        <h3 id="report">How do I report a problem?</h3>
+                        <p>Write to <a href="mailto:ao3advancedmarker@gmail.com">ao3advancedmarker@gmail.com</a> or <a href="https://github.com/Leehsuus/leehsuus.github.io/issues" target="_blank" rel="noopener">open an issue on GitHub</a>. Issues are public, so leave out anything personal. It helps to say:</p>
+                        <ul>
+                        <li>Your browser and device.</li>
+                        <li>The version of Advanced Marker, shown in the menu of its Options Page.</li>
+                        <li>What you clicked, what you expected and what happened instead.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Sidebar TOC -->
+            <aside class="toc-sidebar">
+                <h4>On This Page</h4>
+                <ul>
+                    <li><a href="#drive">1. Google Drive &amp; Other Devices</a></li>
+                    <li><a href="#stats">2. Reading Stats</a></li>
+                    <li><a href="#devices">3. Phones &amp; Browsers</a></li>
+                    <li><a href="#data">4. Your Data &amp; Privacy</a></li>
+                    <li><a href="#help">5. Still Need Help?</a></li>
+                </ul>
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>
+                        <img src="assets/brand/icon48.png" alt="" class="logo-icon"
+                            style="width: 1.5rem; height: 1.5rem; box-shadow: none;">
+                        Advanced Marker
+                    </h3>
+                    <p>An unofficial, privacy-first browser extension for Archive of Our Own, with reading
+                        history, bookmarks, highlights, and cloud sync.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="index.html#features">Showcase</a>
+                            <a href="features.html">All Features</a>
+                        </li>
+                        <li><a href="index.html#pro">Support (PRO)</a></li>
+                        <li><a href="manuals.html">Manuals &amp; Guides</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="releases.html">Release Notes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal &amp; Support</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="https://github.com/Leehsuus/leehsuus.github.io/issues" target="_blank"
+                                rel="noopener">Report an Issue</a></li>
+                        <li><a href="https://github.com/Leehsuus/leehsuus.github.io" target="_blank"
+                                rel="noopener">GitHub Repository</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025-2027 Advanced Marker. Not affiliated with the Organization for Transformative Works. AO3 and Archive of Our Own are trademarks of the Organization for Transformative Works.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const mainNav = document.getElementById('main-nav');
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            navToggle.classList.toggle('open', isOpen);
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+
+    <script>
+        // FAQ search: shows only the questions that have every word typed
+        (function () {
+            const input = document.getElementById('faq-query');
+            const clearBtn = document.getElementById('faq-clear');
+            const status = document.getElementById('faq-status');
+            const index = document.getElementById('faq-index');
+            const sections = [...document.querySelectorAll('.guide-section')].filter(s => s.id !== 'questions');
+            const dividers = document.querySelectorAll('.guide-content .section-divider');
+            const SKIP = new Set(['a', 'an', 'the', 'i', 'my', 'is', 'it', 'its', 'to', 'do', 'does', 'did', 'how', 'why', 'what', 'can', 'on', 'in', 'of', 'and', 'or', 'for', 'not', 'dont', 'doesnt', 'didnt', 'cant', 'with', 'me', 'are', 'was', 'if']);
+            const clean = text => text.toLowerCase().replace(/['\u2019]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+            const items = [...document.querySelectorAll('.faq-item')].map(el => ({
+                el, text: ' ' + clean(el.textContent + ' ' + el.dataset.keywords)
+            }));
+
+            function search() {
+                const typed = clean(input.value).split(' ').filter(Boolean);
+                const useful = typed.filter(w => !SKIP.has(w));
+                const words = useful.length ? useful : typed;
+                const active = words.length > 0;
+                let found = 0;
+                items.forEach(item => {
+                    const match = words.every(w => item.text.includes(' ' + w));
+                    item.el.hidden = !match;
+                    if (match) found++;
+                });
+                sections.forEach(s => { s.hidden = !s.querySelector('.faq-item:not([hidden])'); });
+                dividers.forEach(d => { d.hidden = active; });
+                index.hidden = active;
+                clearBtn.hidden = !input.value;
+                status.hidden = !active;
+                if (!active) return;
+                if (found) {
+                    status.textContent = found === 1 ? '1 question found' : found + ' questions found';
+                } else {
+                    status.innerHTML = 'No questions found. Try another word, or write to <a href="mailto:ao3advancedmarker@gmail.com">ao3advancedmarker@gmail.com</a>.';
+                }
+            }
+
+            function clear() {
+                input.value = '';
+                search();
+            }
+
+            input.addEventListener('input', search);
+            clearBtn.addEventListener('click', () => { clear(); input.focus(); });
+            // Enter closes the phone keyboard so the answers show
+            document.getElementById('faq-search').addEventListener('submit', e => { e.preventDefault(); input.blur(); });
+            // A link to a question hidden by the search clears it first
+            document.addEventListener('click', e => {
+                const link = e.target.closest('a[href^="#"]');
+                const target = link && document.getElementById(link.getAttribute('href').slice(1));
+                if (target && target.closest('[hidden]')) clear();
+            });
+            search();
+        })();
+    </script>
+
+    <!-- Install Modal -->
+    <div id="install-modal-backdrop"></div>
+    <div id="install-modal">
+        <button class="install-close" aria-label="Close" onclick="closeInstallModal()">&times;</button>
+        <h3>Choose your browser</h3>
+        <p>Select the store for your browser to install the extension.</p>
+        <div class="install-options">
+            <div class="install-option">
+                <a href="https://chromewebstore.google.com/detail/ao3-advanced-marker/mfpefhlopjkdhgjmihliggklkkkppfan"
+                    class="btn-install-option btn-chrome" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z" />
+                    </svg>
+                    Chrome Web Store
+                </a>
+                <span class="install-note">For PC. Also for Opera, Brave &amp; Edge</span>
+            </div>
+            <div class="install-option">
+                <a href="https://addons.mozilla.org/en-US/firefox/addon/advanced-marker/"
+                    class="btn-install-option btn-firefox" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style="flex-shrink:0">
+                        <path
+                            d="M11.96 2C6.44 2 1.96 6.48 1.96 12s4.48 10 10 10 10-4.48 10-10S17.48 2 11.96 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm4.33-11.83l-1.07-1.12-3.1 3.23c-.11-.04-.23-.07-.35-.07-1.1 0-2 .9-2 2 0 .15.02.29.05.42L6 14.67v2.1l4.02-4.14c.3.16.63.26.98.26 1.1 0 2-.9 2-2 0-.25-.05-.48-.13-.7l3.46-3.6z" />
+                    </svg>
+                    Firefox Add-ons
+                </a>
+                <span class="install-note">For PC &amp; <strong>Android</strong></span>
+            </div>
+            <div class="install-option">
+                <a href="installGuide.html#iphone" onclick="closeInstallModal()" class="btn-install-option btn-orion">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="24" height="24">
+                        <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                        <path d="M11 18h2" />
+                    </svg>
+                    Orion Browser
+                </a>
+                <span class="install-note">For <strong>iPhone &amp; iPad</strong>: see how to install</span>
+            </div>
+        </div>
+        <a href="installGuide.html#choose" onclick="closeInstallModal()" class="install-help">Need help? Step-by-step install guide →</a>
+    </div>
+    <script>
+        function openInstallModal(e) {
+            if (e) e.preventDefault();
+            document.getElementById('install-modal-backdrop').style.display = 'block';
+            document.getElementById('install-modal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeInstallModal() {
+            document.getElementById('install-modal-backdrop').style.display = 'none';
+            document.getElementById('install-modal').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        document.getElementById('install-modal-backdrop')?.addEventListener('click', closeInstallModal);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && document.getElementById('install-modal').style.display === 'block') closeInstallModal();
+        });
+    </script>
+</body>
+
+</html>
